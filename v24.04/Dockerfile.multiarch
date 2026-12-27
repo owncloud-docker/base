@@ -1,4 +1,4 @@
-FROM owncloud/php:24.04@sha256:75da7a9eab6d792372c1e0848622afcf84bbbc3441971c6fe6a0519ca62d822f
+FROM owncloud/php:24.04@sha256:f83fd1372f8664b975bdb885c3f166f0fe668a625d1c33327ea1842898e2d4c8
 
 LABEL maintainer="ownCloud GmbH <devops@owncloud.com>" \
   org.opencontainers.image.authors="ownCloud DevOps <devops@owncloud.com>" \
